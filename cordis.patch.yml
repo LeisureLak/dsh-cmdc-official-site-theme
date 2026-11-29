@@ -1,0 +1,4 @@
+# Command Code theme: a client-only theme, so the host entry has nothing to do but exist.
+- insert:
+    - id: theme-commandcode
+      name: dsh-theme-commandcode

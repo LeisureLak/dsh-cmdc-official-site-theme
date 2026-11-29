@@ -1,0 +1,51 @@
+{
+  "name": "dsh-theme-commandcode",
+  "version": "0.1.0",
+  "description": "Command Code theme for DeepSeek Harness: pure-black canvas, 1px square borders, Geist typography, inverted selection. Dark and light.",
+  "type": "module",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "skin",
+    "command-code",
+    "geist",
+    "dark-theme"
+  ],
+  "license": "MIT",
+  "files": [
+    "cordis.patch.yml",
+    "lib",
+    "assets",
+    "skin.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}
